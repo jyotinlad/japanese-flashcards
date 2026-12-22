@@ -1,0 +1,31 @@
+0, Rei / Zero
+1, Ichi
+2, Ni
+3, San
+4, Yon / Shi
+5, Go
+6, Roku
+7, Shichi / Nana
+8, Hachi
+9, Kyu / Ku
+Water, Mizu
+Help, Tasukete Kudasai
+Big, Okii
+Small, Chiisana
+Yes, Hai
+No, Iie
+Toilet, Toire
+Excuse Me, Sumimasen
+Thanks, Domo
+Hello, Konnichiwa
+Bye, Sayonara
+Thank You, Arigato
+How Are You, O-Genki Desu Ka
+Good Morning, Ohayo
+Good Evening, Kombanwa
+Nice To Meet You, Hajimemashite
+See You Later, Mata Ato De
+Good Night, O-Yasuminasai
+Please, Onegai Shimasu
+I'm Sorry, Gomen Nasai
+What’s Your Name, O-Namae-Wa
